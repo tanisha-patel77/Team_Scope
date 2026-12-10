@@ -2,10 +2,7 @@
 #   TEAMSCOPE  ·  Employee Segmentation with K-Means (Tkinter GUI)
 #   IBM HR Analytics dataset  ·  Designed & built by Tanisha Patel
 # ==============================================================
-#
-#   Put this file in the same folder as "Employee-Attrition.csv"
-#   (or "WA_Fn-UseC_-HR-Employee-Attrition.csv") and run it.
-#   If neither is found, a window will ask you to pick the CSV.
+
 #
 #   Needs: pandas, numpy, scikit-learn, matplotlib
 # ==============================================================
