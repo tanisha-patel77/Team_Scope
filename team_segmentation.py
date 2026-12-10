@@ -2,7 +2,6 @@
 #   TEAMSCOPE  ·  Employee Segmentation with K-Means (Tkinter GUI)
 #   IBM HR Analytics dataset  ·  Designed & built by Tanisha Patel
 # ==============================================================
-
 #
 #   Needs: pandas, numpy, scikit-learn, matplotlib
 # ==============================================================
